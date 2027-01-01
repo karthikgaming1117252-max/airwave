@@ -1,13 +1,19 @@
 # Using AIRWAVE on Android
 
-AIRWAVE adapts automatically to Android smartphones in both portrait and landscape orientations while preserving every tracking, instrument, effects, and recording feature.
+AIRWAVE runs on Android both as an **installable PWA** and as a **native Android APK** built with Capacitor from the exact same shared codebase.
 
-## Installing to Your Home Screen
+## Option 1: Install Native Android APK
 
-1. Open **Google Chrome** on your Android phone and navigate to your AIRWAVE URL (HTTPS).
+1. Download **`airwave-android.apk`** from the [GitHub Releases](https://github.com/karthikgaming1117252-max/airwave/releases) page (or build locally with `npm run build && npx cap sync android && ./android/gradlew -p android assembleDebug`).
+2. Open the `.apk` file on your Android phone and allow installation from your browser/file manager if prompted.
+3. Grant **Camera** and **Microphone/Audio** permissions on first launch.
+
+## Option 2: Install PWA from Chrome (No APK Needed)
+
+1. Open **Google Chrome** on your Android phone and navigate to your hosted AIRWAVE HTTPS URL.
 2. Tap the **⋮ (three-dot)** menu in the top-right corner.
 3. Tap **Install app** (or **Add to Home screen**).
-4. Confirm **Install**. AIRWAVE will be added to your app drawer and home screen as a full-screen standalone app.
+4. Launch from your home screen for full-screen portrait or landscape studio mode.
 
 ## Mobile Controls & Tips
 
